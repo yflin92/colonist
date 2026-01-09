@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 300px;
+            font-family: sans-serif;
+            padding: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 4px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .res-icon {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Resource Tracker</h3>
+    <table id="resource-table">
+        <thead>
+            <tr>
+                <th>Player</th>
+                <th>🌲</th>
+                <th>🧱</th>
+                <th>🐑</th>
+                <th>🌾</th>
+                <th>🪨</th>
+            </tr>
+        </thead>
+        <tbody id="table-body">
+            <!-- Rows injected here -->
+        </tbody>
+    </table>
+
+    <details style="margin-top: 10px; font-size: 10px; color: #555;">
+        <summary>Debug Info</summary>
+        <div id="debug-info">Waiting for logs...</div>
+    </details>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
